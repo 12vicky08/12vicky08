@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=R%20Vikranth&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Development%20%C2%B7%20Algorithms%20%C2%B7%20Systems%20%26%20Security&descAlignY=58&descSize=18" width="100%" alt="R Vikranth" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=90&lines=Hey+%F0%9F%91%8B%2C+I'm+R+Vikranth;Building+from+healthcare+UIs+to+network+security+labs;Currently+looking+for+internship+opportunities+%F0%9F%9A%80" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=90&lines=Hey+%F0%9F%91%8B%2C+I'm+R+Vikranth;es+%F0%9F%9A%80" alt="Typing introduction" />
 </a>
 
 <br/>
